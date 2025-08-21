@@ -1,6 +1,263 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bakershutt177 | Bakers Hut</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brandPink: '#FFB6C1',
+              brandMustard: '#FFDB58',
+              brandBrown: '#8B4513',
+            },
+            boxShadow: {
+              soft: '0 10px 25px rgba(139, 69, 19, 0.15)',
+              softMd: '0 12px 30px rgba(139, 69, 19, 0.18)',
+            },
+            fontFamily: {
+              display: ['Pacifico', 'cursive'],
+              sans: ['Poppins', 'ui-sans-serif', 'system-ui']
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0px)' },
+                '50%': { transform: 'translateY(-6px)' },
+              }
+            },
+            animation: {
+              float: 'float 4s ease-in-out infinite'
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="description" content="Bakershutt177 - Freshly baked cakes, cupcakes & donuts delivered across Quetta." />
+</head>
+<body class="font-sans text-brandBrown bg-brandPink/20 selection:bg-brandMustard selection:text-brandBrown">
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 backdrop-blur bg-brandPink/80 shadow">
+        <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-3">
+                <a href="#home" class="flex items-center gap-3">
+                    <img src="images/logo.png" alt="Bakershutt177 Logo" class="h-10 w-10 rounded-full ring-2 ring-brandMustard shadow-soft" />
+                    <span class="font-display text-2xl text-brandBrown">Bakershutt177</span>
+                </a>
+                <button id="mobileMenuBtn" class="md:hidden inline-flex items-center justify-center rounded-xl border border-brandBrown/20 bg-white/70 px-3 py-2 text-brandBrown shadow-soft transition hover:-translate-y-0.5 hover:shadow-softMd">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+                <ul id="desktopNav" class="hidden md:flex items-center gap-6 text-[15px] font-medium">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#classic-cakes" class="nav-link">Classic Cakes</a></li>
+                    <li><a href="#marble-cakes" class="nav-link">Marble Cakes</a></li>
+                    <li><a href="#cupcakes-donuts" class="nav-link">Cupcakes/Donuts</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="md:hidden hidden pb-4">
+                <ul class="grid gap-2">
+                    <li><a href="#home" class="mobile-link">Home</a></li>
+                    <li><a href="#classic-cakes" class="mobile-link">Classic Cakes</a></li>
+                    <li><a href="#marble-cakes" class="mobile-link">Marble Cakes</a></li>
+                    <li><a href="#cupcakes-donuts" class="mobile-link">Cupcakes/Donuts</a></li>
+                    <li><a href="#contact" class="mobile-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-brandPink to-brandMustard/20"></div>
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
+            <div class="grid items-center gap-10 lg:grid-cols-2">
+                <div>
+                    <div class="flex items-center gap-4">
+                        <img src="images/logo.png" alt="Bakershutt177 Logo" class="h-16 w-16 rounded-full ring-4 ring-white shadow-soft animate-float" />
+                        <h1 class="font-display text-4xl sm:text-5xl text-brandBrown">Bakershutt177</h1>
+                    </div>
+                    <p class="mt-6 text-lg sm:text-xl text-brandBrown/90 max-w-prose">
+                        Freshly baked cakes, cupcakes & donuts delivered all across Quetta.
+                    </p>
+                    <div class="mt-8 flex flex-wrap items-center gap-4">
+                        <a href="#classic-cakes" class="inline-flex items-center rounded-2xl bg-brandBrown px-6 py-3 text-white shadow-soft transition hover:-translate-y-0.5 hover:shadow-softMd">
+                            Order Now
+                        </a>
+                        <a href="#contact" class="inline-flex items-center rounded-2xl bg-brandMustard/90 px-6 py-3 text-brandBrown shadow-soft transition hover:-translate-y-0.5 hover:shadow-softMd">
+                            Contact
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -top-8 -right-6 h-40 w-40 rounded-full bg-brandMustard/40 blur-2xl"></div>
+                    <div class="absolute -bottom-8 -left-6 h-40 w-40 rounded-full bg-brandPink/60 blur-2xl"></div>
+                    <img src="images/cakes-hero.png" alt="Assorted cakes" class="mx-auto max-h-80 w-auto rounded-3xl bg-white/70 p-6 shadow-soft" onerror="this.style.display='none'" />
+                </div>
+            </div>
+        </div>
+        <div class="bg-brandMustard/20 py-3 text-center text-sm text-brandBrown">Sweetness in every bite</div>
+    </section>
+
+    <!-- CLASSIC CAKES -->
+    <section id="classic-cakes" class="section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Classic Cakes</h2>
+                <p class="section-sub">Our most-loved flavors, baked fresh daily</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Birthday Cake (2 Pound) -->
+                <article class="product-card">
+                    <img src="images/birthdaycake.jpg" alt="Birthday Cake (2 Pound)" class="product-image" />
+                    <div class="p-4">
+                        <h3 class="product-title">Birthday Cake (2 Pound)</h3>
+                        <p class="product-price">PKR 1500</p>
+                    </div>
+                </article>
+
+                <!-- Strawberry Mousse Cake -->
+                <article class="product-card">
+                    <img src="images/strawberry.jpg" alt="Strawberry Mousse Cake" class="product-image" />
+                    <div class="p-4">
+                        <h3 class="product-title">Strawberry Mousse Cake</h3>
+                        <p class="product-price">PKR 1500</p>
+                    </div>
+                </article>
+
+                <!-- 3 Milk Cake -->
+                <article class="product-card">
+                    <img src="images/milkcake.jpg" alt="3 Milk Cake" class="product-image" />
+                    <div class="p-4">
+                        <h3 class="product-title">3 Milk Cake</h3>
+                        <p class="product-price">PKR 2000</p>
+                    </div>
+                </article>
+
+                <!-- Chocolate Vanilla Mousse Cake -->
+                <article class="product-card">
+                    <img src="images/chocolate.jpg" alt="Chocolate Vanilla Mousse Cake" class="product-image" />
+                    <div class="p-4">
+                        <h3 class="product-title">Chocolate Vanilla Mousse Cake</h3>
+                        <p class="product-price">PKR 15000</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARBLE CAKES -->
+    <section id="marble-cakes" class="section alt">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Freshly Baked Marble Cakes</h2>
+            </div>
+            <div class="max-w-md mx-auto">
+                <article class="product-card">
+                    <img src="images/marble.jpg" alt="Marble Cake (serves 6)" class="product-image" />
+                    <div class="p-4">
+                        <h3 class="product-title">Marble Cake (serves 6)</h3>
+                        <p class="product-price">PKR 1200</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUPCAKES & DONUTS -->
+    <section id="cupcakes-donuts" class="section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Cupcakes & Donuts</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl mx-auto">
+                <!-- Donuts -->
+                <article class="product-card">
+                    <img src="images/donuts.jpg" alt="Donuts with Chocolate Topping (12 pcs)" class="product-image" />
+                    <div class="p-4">
+                        <h3 class="product-title">Donuts with Chocolate Topping (12 pcs)</h3>
+                        <p class="product-price">PKR 800</p>
+                    </div>
+                </article>
+                <!-- Cupcakes -->
+                <article class="product-card">
+                    <img src="images/cupcakes.jpg" alt="Cupcakes (1 dozen)" class="product-image" />
+                    <div class="p-4">
+                        <h3 class="product-title">Cupcakes (1 dozen)</h3>
+                        <p class="product-price">PKR 800</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Contact Us</h2>
+            </div>
+            <div class="max-w-2xl mx-auto grid gap-6 sm:grid-cols-2">
+                <div class="rounded-3xl bg-white/80 p-6 shadow-soft backdrop-blur">
+                    <div class="text-sm text-brandBrown/70">Phone</div>
+                    <a href="tel:03458337771" class="mt-1 block text-lg font-semibold text-brandBrown hover:underline">03458337771</a>
+                </div>
+                <div class="rounded-3xl bg-white/80 p-6 shadow-soft backdrop-blur">
+                    <div class="text-sm text-brandBrown/70">Address</div>
+                    <p class="mt-1 text-lg font-semibold text-brandBrown">Quarry Road, Quetta</p>
+                </div>
+            </div>
+            <p class="mt-6 text-center text-brandBrown/80">Delivery available in all Quetta</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brandBrown text-brandPink">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <img src="images/logo.png" alt="Bakershutt177" class="h-8 w-8 rounded-full ring-2 ring-brandMustard" />
+                <span class="font-display text-xl">Bakershutt177</span>
+            </div>
+            <p class="text-sm">&copy; <span id="year"></span> Bakershutt177. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const btn = document.getElementById('mobileMenuBtn');
+      const menu = document.getElementById('mobileMenu');
+      const links = menu?.querySelectorAll('a') || [];
+      btn?.addEventListener('click', () => {
+        menu?.classList.toggle('hidden');
+      });
+      links.forEach(l => l.addEventListener('click', () => menu?.classList.add('hidden')));
+
+      // Current year in footer
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
